@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "zh-cn-language-pack",
+  "name": "简体中文语言包（完整增强）",
+  "version": "0.1.0",
+  "description": "为 Orca 提供完整简体中文界面：在官方 1.4.326 中文资源基础上补齐 2 个缺失键，覆盖 30,004 条可翻译字符串（100%）。纯数据插件，安装无需批准代码执行。",
+  "author": {
+    "name": "li513279388",
+    "url": "https://github.com/li513279388"
+  },
+  "repository": "https://github.com/li513279388/orca-zh-cn-language-pack",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "zh-CN",
+        "path": "locales/zh-CN.json",
+        "displayName": "简体中文（完整增强）"
+      }
+    ]
+  }
+}
